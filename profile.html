@@ -1,37 +1,142 @@
 <!DOCTYPE html>
 <html>
-
 <head>
-    <title>My Profile</title>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <h1>Stuthi Kallolli</h1>
+<header>
+<div class="logo">Portfolio</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#schedule">Schedule</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-    <img src="https://i.pinimg.com/originals/bc/d2/81/bcd281ddd15367238bd44292f278147d.jpg" alt="My LOGO" width="200">
+<section id="home" class="hero">
+<div class="hero-content">
+<img src="https://static.vecteezy.com/system/resources/previews/009/952/670/non_2x/female-profile-picture-vector.jpg" alt="profile">
+<h1>Stuthi Kallolli</h1>
+<p>Computer Science Student | Future Full Stack Developer</p>
+<a href="#projects" class="btn">View My Work</a>
+</div>
+</section>
 
-    <h2>About Me</h2>
-    <p>I am a Computer Science student learning programming and web development.</p>
+<section id="about" class="section">
+<h2>About Me</h2>
+<p>
+I am a Computer Science student passionate about web development,
+programming, and learning new technologies. I enjoy building modern
+websites and solving real-world problems using technology.
+</p>
+</section>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>Python</li>
-        <li>HTML</li>
-        <li>Problem Solving</li>
-    </ul>
+<section id="skills" class="section">
+<h2>My Skills</h2>
 
-    <h2>My GitHub</h2>
-    <a href="https://github.com/stuthi908" target="_blank">
-        Visit My GitHub Profile
-    </a>
+<div class="skills-container">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Python</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+<div class="skill">JavaScript</div>
+</div>
 
+</section>
 
-  <h3>My LINKEDIN </h3>
-    <a href="https://www.linkedin.com/in/stuthi-kallolli-ab1245343?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"target="_blank">
-        Visit My Linkedin Profile
-    </a>
+<section id="projects" class="section">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+<div class="card">
+<h3>Profile Page</h3>
+<p>Simple profile page built using HTML.</p>
+<a href="#">View Project</a>
+</div>
+
+<div class="card">
+<h3>Registration Form</h3>
+<p>HTML form to collect student information.</p>
+<a href="#">View Project</a>
+</div>
+
+<div class="card">
+<h3>Timetable</h3>
+<p>Class schedule built using HTML tables.</p>
+<a href="#">View Project</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="schedule" class="section">
+
+<h2>Learning Schedule</h2>
+
+<table>
+
+<tr>
+<th>Day</th>
+<th>Topic</th>
+<th>Time</th>
+</tr>
+
+<tr>
+<td>Monday</td>
+<td>HTML</td>
+<td>10:00 AM</td>
+</tr>
+
+<tr>
+<td>Tuesday</td>
+<td>CSS</td>
+<td>11:00 AM</td>
+</tr>
+
+<tr>
+<td>Wednesday</td>
+<td>JavaScript</td>
+<td>12:00 PM</td>
+</tr>
+
+<tr>
+<td>Thursday</td>
+<td>Git & GitHub</td>
+<td>01:00 PM</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="contact" class="section">
+
+<h2>Contact Me</h2>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Stuthi Kallolli</p>
+<p>GitHub: github.com/stuthi908</p>
+</footer>
 
 </body>
-
 </html>
+
